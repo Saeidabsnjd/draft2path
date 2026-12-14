@@ -1,4 +1,4 @@
-# draft2path-mr — Sub-15 ms Path-Traced Neural Reconstruction from Real-Time Rasterizer Drafts
+# draft2path — Sub-15 ms Path-Traced Neural Reconstruction from Real-Time Rasterizer Drafts
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.2%2B-orange)
