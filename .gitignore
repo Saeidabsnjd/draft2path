@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large binary files & PDFs
+*.pdf
+
+# 3D assets & Blender auto-saves
+*.blend1
+*.blend2
+
+# Datasets and rendered outputs
+/data/
+/dataset/
+renders/
+output/
+checkpoints/
+logs/
+
+# Environments
+.env
+.venv/
+env/
+venv/
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private Notes & Math Handbooks
+Mathematical_Foundations.md
+PIPELINE_OVERVIEW.md
+docs/
+assets/
+
+# Downloader utilities and temporary inspection scratch
+src/utils/download_*.py
+inspect_model.py
+src/infer_draft.py
